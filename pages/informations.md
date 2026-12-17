@@ -5,7 +5,7 @@
 School email — [@mail.mcgill.ca](mailto:oscar.lallier@mail.mcgill.ca)
 Work email — [@cbarchitectes.com](mailto:o.lallier@cbarchitectes.com)
 
-[LinkedIn](www.linkedin.com/in/oslal)
+[LinkedIn](https://www.linkedin.com/in/oslal)
 
 ### Work
 
