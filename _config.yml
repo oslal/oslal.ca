@@ -22,3 +22,8 @@ defaults:
       path: "pages/informations.md"
     values:
       permalink: /informations/
+  - scope:
+      path: "pages/people.md"
+    values:
+      permalink: /people/
+      layout: none
