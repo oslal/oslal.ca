@@ -42,7 +42,7 @@
       <div class="pm-type">{{ page.Type }}</div>
       <div class="pm-inst">{{ page.Institution }}</div>
       <div class="pm-date">{{ page.Date | date: "%d.%m.%Y" }}</div>
-      {% if page.People %}<div class="pm-people">{{ page.People | join: ", " }}</div>{% endif %}
+      {% if page.People %}<div class="pm-people">{% for n in page.People %}{% assign url = site.data.people[n] %}{% if url and url != "" %}<a href="{{ url }}" target="_blank" rel="noopener">{{ n }}</a>{% else %}{{ n }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</div>{% endif %}
     </div>
     {% endif %}
 
@@ -53,7 +53,7 @@
     {{ content }}
     {% endif %}
 
-    <span class="footer">©<span class="full">&nbsp;2026 Oscar Lallier</span></span>
+    <span class="footer">©<span class="full">&nbsp;<span class="year">{{ site.time | date: '%Y' }}</span> Oscar Lallier</span></span>
   </div>
 
   <script src="/assets/main.js?v={{ site.time | date: '%s' }}"></script>
