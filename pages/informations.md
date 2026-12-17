@@ -1,16 +1,15 @@
 ---
 ---
-
 ### Contact
 
-Institutional email — [@mail.mcgill.ca](mailto:oscar.lallier@mail.mcgill.ca)
+School email — [@mail.mcgill.ca](mailto:oscar.lallier@mail.mcgill.ca)
 Work email — [@cbarchitectes.com](mailto:o.lallier@cbarchitectes.com)
 
-[LinkedIn](https://www.linkedin.com/in/oscar-lallier/)
+[LinkedIn](www.linkedin.com/in/oslal)
 
-### Experience
+### Work
 
-[CB Architectes](https://cbarchitectes.com), Montréal
+[CB Architectes](https://cbarchitectes.com), Montréal 
 [Kuník de Morsier](https://www.kunikdemorsier.ch), Lausanne
 
 ### Education
@@ -18,7 +17,7 @@ Work email — [@cbarchitectes.com](mailto:o.lallier@cbarchitectes.com)
 M.Eng., Sustainability in Engineering and Design — [McGill University](https://www.mcgill.ca/tised/), 2026 / 2027
 M.Arch. — [McGill University](https://www.mcgill.ca/architecture/), 2024 / 2026
 Academic exchange — [École Polytechnique Fédérale de Lausanne](https://www.epfl.ch/schools/enac/), 2023 / 2024
-B.Sc. in Architecture — [Université de Montréal](https://www.umontreal.ca/), 2021 / 2024
+B.Sc., Architecture — [Université de Montréal](https://www.umontreal.ca/), 2021 / 2024
 DEC, Sciences, lettres et arts — [Collège de Maisonneuve](https://www.cmaisonneuve.qc.ca/), 2019 / 2021
 
 ### Awards
