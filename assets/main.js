@@ -135,6 +135,9 @@ function initImages() {
 function initFooter() {
   const footer = document.querySelector('.footer');
   if (!footer) return;
+  /* © year is always the current one */
+  const y = footer.querySelector('.year');
+  if (y) y.textContent = new Date().getFullYear();
   footer.addEventListener('click', (e) => {
     e.stopPropagation();
     footer.classList.toggle('open');
@@ -180,11 +183,23 @@ function protectImages() {
   document.addEventListener('dragstart',   (e) => { if (isImg(e.target)) e.preventDefault(); });
 }
 
+/* ---------- Archives: long institution names shorten only when they don't fit on one line ---------- */
+function fitInstitutions() {
+  document.querySelectorAll('.p-inst[data-short]').forEach(el => {
+    if (!el.dataset.full) el.dataset.full = el.textContent;
+    el.textContent = el.dataset.full;              // try the full name first
+    el.style.whiteSpace = 'nowrap';
+    if (el.scrollWidth > el.clientWidth) el.textContent = el.dataset.short;
+    el.style.whiteSpace = '';
+  });
+}
+
 /* ---------- Init ---------- */
 window.addEventListener('DOMContentLoaded', () => {
   setRowHeightVar();
   initNav();
   initFooter();
+  fitInstitutions();
   applyGuides();
   initPreview();
   initImages();
@@ -195,4 +210,4 @@ window.addEventListener('DOMContentLoaded', () => {
   requestAnimationFrame(drawGrid);
 });
 window.addEventListener('load', drawGrid);
-window.addEventListener('resize', () => { setRowHeightVar(); drawGrid(); });
+window.addEventListener('resize', () => { fitInstitutions(); setRowHeightVar(); drawGrid(); });

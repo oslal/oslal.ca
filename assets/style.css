@@ -7,6 +7,21 @@
   font-style: normal;
   font-display: swap;
 }
+/* Suisse Works — link text, in notes and in the People row */
+@font-face {
+  font-family: 'Suisse Works';
+  src: url('/assets/SuisseWorks-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Suisse Works';
+  src: url('/assets/SuisseWorks-RegularItalic.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
 /* Medium — ##### headings in notes */
 @font-face {
   font-family: 'PP Neue Montreal';
@@ -159,19 +174,20 @@ body[data-page="archives"] .page-grid {
   vertical-align: 0.02em;
 }
 
-/* ---------- Links in notes: external ones get ↗ automatically ---------- */
-.note a { color: inherit; text-decoration: none; }
-.note a:hover { text-decoration: underline; }
+/* ---------- Links in notes + People row: external ones get ↗ automatically ---------- */
+.note a, .pm-people a { color: inherit; text-decoration: none; }
+.note a:hover, .pm-people a:hover { text-decoration: underline; }
 .note a[href^="http"]::after,
-.note a[href^="mailto"]::after { content: '\2197'; margin-left: 0.1em; }
+.note a[href^="mailto"]::after,
+.pm-people a::after { content: '\2197'; margin-left: 0.1em; }
 
-/* In-text links only (inside a paragraph or list of the note):
-   link text in Times New Roman, tracking -33 (= -0.033em); the ↗ stays in PP Neue Montreal */
-.note p a, .note li a {
-  font-family: 'Times New Roman', Times, serif;
+/* In-text links and contributor links:
+   link text in Suisse Works Regular, tracking -33 (= -0.033em); the ↗ stays in PP Neue Montreal */
+.note p a, .note li a, .pm-people a {
+  font-family: 'Suisse Works', 'Times New Roman', serif;
   letter-spacing: -0.033em;
 }
-.note p a::after, .note li a::after {
+.note p a::after, .note li a::after, .pm-people a::after {
   font-family: 'PP Neue Montreal', 'Helvetica Neue', Helvetica, Arial, sans-serif;
   letter-spacing: -0.01em;
   display: inline-block;   /* keeps the hover underline off the arrow */
