@@ -174,20 +174,19 @@ body[data-page="archives"] .page-grid {
   vertical-align: 0.02em;
 }
 
-/* ---------- Links in notes + People row: external ones get ↗ automatically ---------- */
+/* ---------- Links in notes get ↗ automatically; People-row links stay plain (grey, underline on hover) ---------- */
 .note a, .pm-people a { color: inherit; text-decoration: none; }
 .note a:hover, .pm-people a:hover { text-decoration: underline; }
 .note a[href^="http"]::after,
-.note a[href^="mailto"]::after,
-.pm-people a::after { content: '\2197'; margin-left: 0.1em; }
+.note a[href^="mailto"]::after { content: '\2197'; margin-left: 0.1em; }
 
-/* In-text links and contributor links:
+/* In-text links only (paragraphs and lists of a note):
    link text in Suisse Works Regular, tracking -33 (= -0.033em); the ↗ stays in PP Neue Montreal */
-.note p a, .note li a, .pm-people a {
+.note p a, .note li a {
   font-family: 'Suisse Works', 'Times New Roman', serif;
   letter-spacing: -0.033em;
 }
-.note p a::after, .note li a::after, .pm-people a::after {
+.note p a::after, .note li a::after {
   font-family: 'PP Neue Montreal', 'Helvetica Neue', Helvetica, Arial, sans-serif;
   letter-spacing: -0.01em;
   display: inline-block;   /* keeps the hover underline off the arrow */
